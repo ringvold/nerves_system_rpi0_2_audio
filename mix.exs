@@ -1,8 +1,8 @@
 defmodule NervesSystemRpi02.MixProject do
   use Mix.Project
 
-  @github_organization "nerves-project"
-  @app :nerves_system_rpi0_2
+  @github_organization "ringvold"
+  @app :nerves_system_rpi0_2_audio
   @source_url "https://github.com/#{@github_organization}/#{@app}"
   @version Path.join(__DIR__, "VERSION")
            |> File.read!()
